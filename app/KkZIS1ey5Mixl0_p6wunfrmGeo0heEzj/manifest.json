@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T02:01:38Z",
+ "lastUpdated": "2026-12-01T04:40:42Z",
  "encryption": {
   "cipher": "AES-256-GCM",
   "kdf": "PBKDF2-HMAC-SHA256 -> HKDF-SHA256",
@@ -14,8 +14,8 @@
    "bytes": 114982
   },
   "days.json.enc": {
-   "sha256": "4bcca16939f371dfe835689cfcefc0b565f19075bb1da69afe88e9750c84c312",
-   "bytes": 225582
+   "sha256": "d8fa97d4a5232f7f8658fdd8b1812095941d61998acab2836f5460bc8a7005f2",
+   "bytes": 224945
   },
   "essentials.json.enc": {
    "sha256": "df415e21f21691491c19077575663bea15d1574846489ecac8c16123a988dcd3",
@@ -30,8 +30,8 @@
    "bytes": 1008
   },
   "insights.json.enc": {
-   "sha256": "01afb807df90d8a9367ff821b922b0a84db12e6e3aee8d234655293d17651fbb",
-   "bytes": 31771
+   "sha256": "e79038b1346ce0663b317910d7b2a8b7ac8595117d7a0461be539a4b7aa40ff4",
+   "bytes": 31814
   },
   "language.json.enc": {
    "sha256": "8084f42cb9da420a915b3b3c083d6ebeb3f0441aee6a81d683f79f0ec5377142",
